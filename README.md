@@ -2,6 +2,8 @@
 
 Roguelike de cartas em português, direto no navegador. Escolha seu inicial, monte um baralho de golpes e suba 30 andares até o Campeão.
 
+**Jogar: https://poke-spire-six.vercel.app/**
+
 Feito a partir do [Poké Spire original](https://github.com/ricardorubens1/PokeSpire), de ricardorubens1. As artes e os sprites são os mesmos do original.
 
 ## O que tem
